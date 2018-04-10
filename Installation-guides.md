@@ -1,1 +1,1 @@
-This are the installation guides
+Here you will find all installation guides in the near future.
