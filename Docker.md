@@ -1,0 +1,19 @@
+# Docker
+There are multiple docker images available. All have different and meaningful tags.
+
+## Link
+Full docker hub page can be found [here](https://hub.docker.com/r/uping/embystat/)
+
+## Tags
+### Windows amd64
+For Docker on Windows you have 3 tags to choice from. Most of the time you will want to run the `latest-win` tag.
+* `latest-win` (most recommended tag)
+* `beta-win` (more stable release, but still not production ready)
+* `nightly-win` (very unstable nightly builds, may create a black hole when running)
+
+These images are based on the [`microsoft/aspnetcore:2.0-nanoserver-1709`](https://hub.docker.com/r/microsoft/aspnetcore/) image. You can find the docker file [here](https://github.com/mregni/EmbyStat/blob/master/Dockerfile-win)
+
+### Linux amd64
+* `latest-linux` (most recommended tag)
+
+These images are based on the [`microsoft/aspnetcore:2.0-jessie`](https://hub.docker.com/r/microsoft/aspnetcore/) image. You can find the docker file [here](https://github.com/mregni/EmbyStat/blob/master/Dockerfile-linux)
