@@ -1,3 +1,3 @@
-[Windows IIS](https://github.com/mregni/EmbyStat/wiki/Windows-IIS)
-
-[Windows kestrel](https://github.com/mregni/EmbyStat/wiki/Windows-Kestrel)
+### Hosting
+* [Windows IIS](Windows-IIS)
+* [Windows Kestrel](Windows-Kestrel)
