@@ -3,6 +3,7 @@ Full docker hub page can be found [here](https://hub.docker.com/r/uping/embystat
 
 ## Run
 Use following command to create the EmbyStat docker image. 
+
 `docker run -p <port>:80 uping/embystat:<tag>`
 
 ## Tags
