@@ -1,5 +1,3 @@
-There are multiple docker images available. All have different and meaningful tags.
-
 ## Link
 Full docker hub page can be found [here](https://hub.docker.com/r/uping/embystat/)
 
