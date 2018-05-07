@@ -1,5 +1,5 @@
 ### Main
-* [Intro](Intro)
+* [Intro](home)
 ### Hosting
 * [Windows IIS](Windows-IIS)
 * [Windows Kestrel](Windows-Kestrel)
