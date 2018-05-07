@@ -1,1 +1,0 @@
-Here you will find all installation guides in the near future.
