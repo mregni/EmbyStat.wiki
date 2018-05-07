@@ -1,4 +1,3 @@
-# Docker
 There are multiple docker images available. All have different and meaningful tags.
 
 ## Link
