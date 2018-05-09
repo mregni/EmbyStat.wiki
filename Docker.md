@@ -17,5 +17,7 @@ These images are based on the [`microsoft/aspnetcore:2.0-nanoserver-1709`](https
 
 ### Linux amd64
 * `latest-linux` (most recommended tag)
+* `beta-linux` (more stable release, but still not production ready)
+* `nightly-linux` (very unstable nightly builds)
 
 These images are based on the [`microsoft/aspnetcore:2.0-jessie`](https://hub.docker.com/r/microsoft/aspnetcore/) image. You can find the docker file [here](https://github.com/mregni/EmbyStat/blob/master/Dockerfile-linux)
