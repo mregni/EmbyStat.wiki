@@ -7,4 +7,4 @@ The app can use the self-hosting features of .NET CORE. This is a very easy way 
 3. Unzip it to a folder of your choice.
 4. Open a command prompt in the folder 
 5. Run the following command: `dotnet run EmbyStat.Web.dll`
-6. Wait a moment and go to [http://localhost:5000](http://localhost:5000)
+6. Wait a moment and go to [http://localhost:6555](http://localhost:6555)
