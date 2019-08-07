@@ -23,7 +23,5 @@ These images are based on the [`microsoft/aspnetcore:2.0-nanoserver-1709`](https
 These images are based on the [`microsoft/dotnet:2.2.1-runtime`](https://hub.docker.com/r/microsoft/aspnetcore/) image. You can find the docker file [here](https://github.com/mregni/EmbyStat/blob/develop/linux.dockerfile)
 
 ## Volumes
-Following list can be mounted so files can be access locally
-- /app/Logs
-- /app/Database
-- /app/Settings
+The following folders can be mounted so files can be accessed locally
+- /app/config
