@@ -3,6 +3,7 @@
 ### Hosting
 * [Windows IIS](Windows-IIS)
 * [Windows Kestrel](Windows-Kestrel)
+* [Debian](Debian)
 * [Docker](docker)
 * [Nginx](Nginx)
 ### Application
